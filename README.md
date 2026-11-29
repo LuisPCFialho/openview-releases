@@ -5,13 +5,13 @@
 **IPTV player for Android phones, tablets and TVs**
 Leitor de IPTV para telemóveis, tablets e televisores Android
 
-[![Latest version](https://img.shields.io/github/v/release/=version&color=2ea44f)](../../releases/latest)
+[![Latest version](https://img.shields.io/github/v/release/LuisPCFialho/openview-releases?label=version&color=2ea44f)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/LuisPCFialho/openview-releases/total?color=blue)](../../releases/latest)
 [![Google Play](https://img.shields.io/badge/Google%20Play-available-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.openview.iptv)
 
 ### [⬇ Download OpenViewIPTV.apk](https://github.com/LuisPCFialho/openview-releases/releases/latest/download/OpenViewIPTV.apk)
 
-Version **1.32.3** · 2026-11-29 · 9,9 MB
+Version **1.32.3** · 2026-10-24 · 9.9 MB
 
 </div>
 
