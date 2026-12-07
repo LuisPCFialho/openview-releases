@@ -11,17 +11,16 @@ Leitor de IPTV para telemóveis, tablets e televisores Android
 
 ### [⬇ Download OpenViewIPTV.apk](https://github.com/LuisPCFialho/openview-releases/releases/latest/download/OpenViewIPTV.apk)
 
-Version **1.32.5** · 2026-12-07 · 9.9 MB
+Version **1.32.6** · 2026-12-07 · 9.9 MB
 
 </div>
 
 ---
 
-## What's new · Novidades (1.32.5)
+## What's new · Novidades (1.32.6)
 
-- **Adicionar a lista pelo telemóvel:** na TV, em Fontes › Pelo telemóvel, aparece um código QR. Lê-o com o telemóvel, cola os dados do teu fornecedor e a lista aparece na TV sozinha, sem escrever com o comando. Os dados vão cifrados de ponta a ponta: só a tua TV os consegue ler.
-- O ecrã das fontes diz logo que a app não traz canais e que precisas de uma lista do teu fornecedor de IPTV.
-- Nas TVs com a versão da Google Play, a app pede de vez em quando uma avaliação, depois de várias sessões que correram bem.
+- Quem compra o Premium dentro da app (fora da Google Play) passa a ver o código de ativação no ecrã Premium, para o usar nos outros aparelhos (até 5 na vitalícia, 2 na anual).
+- O ecrã Premium já não diz que o código foi enviado por email: explica onde o encontrar.
 
 ## Install · Instalar
 
@@ -44,7 +43,7 @@ Android 7.1 or newer · phone, tablet, Android TV, Google TV or Fire TV.
 ## Verify the download · Verificar a descarga
 
 ```
-SHA-256  74f6f03330c0e65c1f69d1ae3901e395210815a7690caf496ea131fa73892903
+SHA-256  6efe6152917424c52a9153430f9096d0eb28acbd1d2a271a588fde8e6a630f76
 ```
 
 ---
