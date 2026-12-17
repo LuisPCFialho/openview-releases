@@ -11,17 +11,15 @@ Leitor de IPTV para telemóveis, tablets e televisores Android
 
 ### [⬇ Download OpenViewIPTV.apk](https://github.com/LuisPCFialho/openview-releases/releases/latest/download/OpenViewIPTV.apk)
 
-Version **1.32.8** · 2026-12-17 · 10.1 MB
+Version **1.32.9** · 2026-12-17 · 10.1 MB
 
 </div>
 
 ---
 
-## What's new · Novidades (1.32.8)
+## What's new · Novidades (1.32.9)
 
-- Ao adicionar uma lista, se não for possível carregar os canais (endereço ou dados errados, servidor em baixo), a app mostra o motivo e deixa corrigir, em vez de abrir uma lista vazia.
-- Corrigido o ecrã de fontes na TV, onde o aviso "O OpenView não inclui canais" e o botão de adicionar pelo telemóvel apareciam cortados.
-- Contagem anónima de listas adicionadas com sucesso, para melhorar o arranque. Não inclui endereços nem dados da lista.
+- Os avisos do fim do teste grátis passam a dizer o que usaste durante o teste (replay, gravações agendadas, lembretes), em vez de uma lista genérica. Os números ficam só no teu aparelho.
 
 ## Install · Instalar
 
@@ -44,7 +42,7 @@ Android 7.1 or newer · phone, tablet, Android TV, Google TV or Fire TV.
 ## Verify the download · Verificar a descarga
 
 ```
-SHA-256  bc3d743ab55291657bd3d1266fd4ec1b77af3b8bc61e6a3ce26dd68be12813d3
+SHA-256  f23bc16b72f72998ac5422d20a1b9b8af6566e981cc2e74bfabbed69bd3619f2
 ```
 
 ---
